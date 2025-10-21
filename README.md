@@ -11,7 +11,7 @@ EduEase is designed with a core mission: to make learning accessible for everyon
 
 Traditional online learning, especially through video platforms like YouTube, presents significant barriers for students with learning disabilities. Long, unstructured content can be overwhelming, making it difficult to:
 
-Maintain focus and attention.
+Maintain focus and attention
 
 Identify key concepts from conversational filler.
 
