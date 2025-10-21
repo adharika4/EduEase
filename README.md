@@ -5,7 +5,7 @@ An AI-powered learning assistant that transforms dense educational YouTube video
 
 EduEase is designed with a core mission: to make learning accessible for everyone, especially students with cognitive and attention-related disabilities like Dyslexia and ADHD. By leveraging a powerful suite of AI models, our app deconstructs long video lectures into notes that are easy to read, listen to, visualize, and test.
 
-
+#comment
 
 ### **The Problem**
 
